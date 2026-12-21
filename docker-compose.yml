@@ -10,7 +10,7 @@ services:
       - RDAP_CONCURRENCY=${RDAP_CONCURRENCY:-5}
       - RDAP_TIMEOUT_SECONDS=${RDAP_TIMEOUT_SECONDS:-10}
     volumes:
-      - ./data:/data
+      - ./data:/data:rw
     networks:
       - domain-checker
     healthcheck:
